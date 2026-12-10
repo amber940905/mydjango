@@ -1,0 +1,62 @@
+[
+{
+  "model": "mysite.post",
+  "pk": 1,
+  "fields": {
+    "title": "我的第一個貼文",
+    "slug": "post1",
+    "body": "這是我的部落格\r\n\r\n歡迎大家來看",
+    "pub_date": "2026-12-10T15:17:13.201Z"
+  }
+},
+{
+  "model": "mysite.post",
+  "pk": 2,
+  "fields": {
+    "title": "我的第二個貼文",
+    "slug": "post2",
+    "body": "今天開始學習 Django 網頁框架，希望能順利完成自己的部落格網站。",
+    "pub_date": "2026-12-10T15:17:37.788Z"
+  }
+},
+{
+  "model": "mysite.post",
+  "pk": 3,
+  "fields": {
+    "title": "我的第三個貼文",
+    "slug": "post3",
+    "body": "今天學習了 SQLite 資料庫的操作，以及如何透過後台管理文章。",
+    "pub_date": "2026-12-10T15:17:56.444Z"
+  }
+},
+{
+  "model": "mysite.post",
+  "pk": 4,
+  "fields": {
+    "title": "我的第四個貼文",
+    "slug": "post4",
+    "body": "最近正在練習網頁設計，希望能將所學的知識運用在未來的專案中。",
+    "pub_date": "2026-12-10T15:18:13.662Z"
+  }
+},
+{
+  "model": "mysite.post",
+  "pk": 5,
+  "fields": {
+    "title": "我的第五個貼文",
+    "slug": "post5",
+    "body": "這是我的 Django 部落格實作紀錄，未來也會持續分享更多學習心得。",
+    "pub_date": "2026-12-10T15:18:29.940Z"
+  }
+},
+{
+  "model": "mysite.post",
+  "pk": 6,
+  "fields": {
+    "title": "午後的甜點時光",
+    "slug": "post6",
+    "body": "今天想分享一段悠閒的午後時光，搭配草莓蛋糕和一杯拿鐵，享受生活中的小小幸福。\r\n\r\n<br><br>\r\n<img src=\"https://gcdnb.pbrd.co/images/W7nAKQokU5iP.png\" width=\"500\">",
+    "pub_date": "2026-12-10T16:01:56.617Z"
+  }
+}
+]
